@@ -1,0 +1,8 @@
+POSTHREADS = 4
+
+# Pour plus tard - KMZ support
+# lxml pour parser les KMZ
+# fiona pour lire les formats géospatiaux
+
+# Simulation de capteurs
+python-cron>=0.1.1
